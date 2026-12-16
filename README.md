@@ -1,5 +1,12 @@
 # Monde des Fees
 
+## Jouer dans le navigateur
+
+https://s2bastien77.github.io/open_world_game/
+
+Sur ordinateur : ZQSD ou fleches pour se deplacer, E pour parler.
+Sur mobile : utilisez les boutons tactiles.
+
 Petit jeu monde ouvert en 2D realise avec Pygame.
 
 ## Installation

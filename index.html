@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monde des Fees</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" width="960" height="540" aria-label="Jeu Monde des Fees"></canvas>
+    <div class="mobile-controls" aria-label="Controles tactiles">
+      <button data-key="ArrowLeft" aria-label="Gauche">&larr;</button>
+      <button data-key="ArrowUp" aria-label="Haut">&uarr;</button>
+      <button data-key="ArrowDown" aria-label="Bas">&darr;</button>
+      <button data-key="ArrowRight" aria-label="Droite">&rarr;</button>
+      <button class="action" data-action="interact">E</button>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
